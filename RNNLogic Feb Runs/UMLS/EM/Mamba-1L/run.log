@@ -1,0 +1,395 @@
+2026-02-02 22:04:39 INFO     ==================================================
+2026-02-02 22:04:39 INFO     ATTENTION MODE ENABLED
+2026-02-02 22:04:39 INFO     Gradient clipping: max_norm=1.0
+2026-02-02 22:04:39 INFO     ==================================================
+2026-02-02 22:04:40 INFO     -------------------------
+2026-02-02 22:04:40 INFO     | Pre-train Generator (Mamba)
+2026-02-02 22:04:40 INFO     -------------------------
+2026-02-02 22:04:41 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:04:41 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:07:25 INFO     1000 10000 1.728824
+2026-02-02 22:10:13 INFO     2000 10000 1.439388
+2026-02-02 22:13:02 INFO     3000 10000 1.327488
+2026-02-02 22:15:51 INFO     4000 10000 1.267148
+2026-02-02 22:18:40 INFO     5000 10000 1.217620
+2026-02-02 22:21:29 INFO     6000 10000 1.194296
+2026-02-02 22:24:18 INFO     7000 10000 1.178076
+2026-02-02 22:27:06 INFO     8000 10000 1.179441
+2026-02-02 22:29:55 INFO     9000 10000 1.157099
+2026-02-02 22:32:43 INFO     10000 10000 1.153134
+2026-02-02 22:32:43 INFO     -------------------------
+2026-02-02 22:32:43 INFO     | EM Iteration: 1/10
+2026-02-02 22:32:43 INFO     -------------------------
+2026-02-02 22:32:43 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:32:45 INFO     Predictor: read 2108 rules from list.
+2026-02-02 22:32:45 INFO     Preprocess training set
+2026-02-02 22:32:45 INFO     >>>>> Predictor: Training
+2026-02-02 22:32:46 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:32:47 INFO     Data : 1306
+2026-02-02 22:32:47 INFO     Hit1 : 0.100306
+2026-02-02 22:32:47 INFO     Hit3 : 0.251914
+2026-02-02 22:32:47 INFO     Hit10: 0.598009
+2026-02-02 22:32:47 INFO     MR   : 17.213629
+2026-02-02 22:32:47 INFO     MRR  : 0.241582
+2026-02-02 22:32:47 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:32:50 INFO     Data : 3264
+2026-02-02 22:32:50 INFO     Hit1 : 0.348652
+2026-02-02 22:32:50 INFO     Hit3 : 0.597426
+2026-02-02 22:32:50 INFO     Hit10: 0.743873
+2026-02-02 22:32:50 INFO     MR   : 13.149050
+2026-02-02 22:32:50 INFO     MRR  : 0.497843
+2026-02-02 22:32:50 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:32:51 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:32:51 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:33:05 INFO     100 100 1.356984
+2026-02-02 22:33:05 INFO     -------------------------
+2026-02-02 22:33:05 INFO     | EM Iteration: 2/10
+2026-02-02 22:33:05 INFO     -------------------------
+2026-02-02 22:33:05 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:33:06 INFO     Predictor: read 2174 rules from list.
+2026-02-02 22:33:06 INFO     Preprocess training set
+2026-02-02 22:33:06 INFO     >>>>> Predictor: Training
+2026-02-02 22:33:08 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:33:09 INFO     Data : 1306
+2026-02-02 22:33:09 INFO     Hit1 : 0.093415
+2026-02-02 22:33:09 INFO     Hit3 : 0.248086
+2026-02-02 22:33:09 INFO     Hit10: 0.608729
+2026-02-02 22:33:09 INFO     MR   : 16.944104
+2026-02-02 22:33:09 INFO     MRR  : 0.239867
+2026-02-02 22:33:09 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:33:12 INFO     Data : 3264
+2026-02-02 22:33:12 INFO     Hit1 : 0.364277
+2026-02-02 22:33:12 INFO     Hit3 : 0.593750
+2026-02-02 22:33:12 INFO     Hit10: 0.749081
+2026-02-02 22:33:12 INFO     MR   : 13.346661
+2026-02-02 22:33:12 INFO     MRR  : 0.505790
+2026-02-02 22:33:12 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:33:13 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:33:13 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:33:27 INFO     100 100 1.388651
+2026-02-02 22:33:27 INFO     -------------------------
+2026-02-02 22:33:27 INFO     | EM Iteration: 3/10
+2026-02-02 22:33:27 INFO     -------------------------
+2026-02-02 22:33:27 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:33:29 INFO     Predictor: read 2212 rules from list.
+2026-02-02 22:33:29 INFO     Preprocess training set
+2026-02-02 22:33:29 INFO     >>>>> Predictor: Training
+2026-02-02 22:33:30 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:33:32 INFO     Data : 1306
+2026-02-02 22:33:32 INFO     Hit1 : 0.101072
+2026-02-02 22:33:32 INFO     Hit3 : 0.254211
+2026-02-02 22:33:32 INFO     Hit10: 0.613323
+2026-02-02 22:33:32 INFO     MR   : 16.993109
+2026-02-02 22:33:32 INFO     MRR  : 0.246190
+2026-02-02 22:33:32 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:33:34 INFO     Data : 3264
+2026-02-02 22:33:34 INFO     Hit1 : 0.362439
+2026-02-02 22:33:34 INFO     Hit3 : 0.590993
+2026-02-02 22:33:34 INFO     Hit10: 0.751838
+2026-02-02 22:33:34 INFO     MR   : 13.049939
+2026-02-02 22:33:34 INFO     MRR  : 0.504900
+2026-02-02 22:33:34 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:33:36 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:33:36 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:33:50 INFO     100 100 1.302568
+2026-02-02 22:33:50 INFO     -------------------------
+2026-02-02 22:33:50 INFO     | EM Iteration: 4/10
+2026-02-02 22:33:50 INFO     -------------------------
+2026-02-02 22:33:50 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:33:51 INFO     Predictor: read 2277 rules from list.
+2026-02-02 22:33:51 INFO     Preprocess training set
+2026-02-02 22:33:51 INFO     >>>>> Predictor: Training
+2026-02-02 22:33:53 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:33:55 INFO     Data : 1306
+2026-02-02 22:33:55 INFO     Hit1 : 0.101072
+2026-02-02 22:33:55 INFO     Hit3 : 0.258040
+2026-02-02 22:33:55 INFO     Hit10: 0.601838
+2026-02-02 22:33:55 INFO     MR   : 17.814701
+2026-02-02 22:33:55 INFO     MRR  : 0.244637
+2026-02-02 22:33:55 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:33:57 INFO     Data : 3264
+2026-02-02 22:33:57 INFO     Hit1 : 0.353554
+2026-02-02 22:33:57 INFO     Hit3 : 0.592525
+2026-02-02 22:33:57 INFO     Hit10: 0.742341
+2026-02-02 22:33:57 INFO     MR   : 14.353707
+2026-02-02 22:33:57 INFO     MRR  : 0.497319
+2026-02-02 22:33:57 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:33:59 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:33:59 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:34:14 INFO     100 100 1.355416
+2026-02-02 22:34:14 INFO     -------------------------
+2026-02-02 22:34:14 INFO     | EM Iteration: 5/10
+2026-02-02 22:34:14 INFO     -------------------------
+2026-02-02 22:34:14 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:34:15 INFO     Predictor: read 2363 rules from list.
+2026-02-02 22:34:15 INFO     Preprocess training set
+2026-02-02 22:34:15 INFO     >>>>> Predictor: Training
+2026-02-02 22:34:17 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:34:18 INFO     Data : 1306
+2026-02-02 22:34:18 INFO     Hit1 : 0.099541
+2026-02-02 22:34:18 INFO     Hit3 : 0.250383
+2026-02-02 22:34:18 INFO     Hit10: 0.601838
+2026-02-02 22:34:18 INFO     MR   : 17.934150
+2026-02-02 22:34:18 INFO     MRR  : 0.242449
+2026-02-02 22:34:18 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:34:21 INFO     Data : 3264
+2026-02-02 22:34:21 INFO     Hit1 : 0.345895
+2026-02-02 22:34:21 INFO     Hit3 : 0.579350
+2026-02-02 22:34:21 INFO     Hit10: 0.738971
+2026-02-02 22:34:21 INFO     MR   : 14.348192
+2026-02-02 22:34:21 INFO     MRR  : 0.489983
+2026-02-02 22:34:21 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:34:22 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:34:22 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:34:38 INFO     100 100 1.314077
+2026-02-02 22:34:38 INFO     -------------------------
+2026-02-02 22:34:38 INFO     | EM Iteration: 6/10
+2026-02-02 22:34:38 INFO     -------------------------
+2026-02-02 22:34:38 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:34:39 INFO     Predictor: read 2365 rules from list.
+2026-02-02 22:34:39 INFO     Preprocess training set
+2026-02-02 22:34:39 INFO     >>>>> Predictor: Training
+2026-02-02 22:34:41 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:34:42 INFO     Data : 1306
+2026-02-02 22:34:42 INFO     Hit1 : 0.098775
+2026-02-02 22:34:42 INFO     Hit3 : 0.249617
+2026-02-02 22:34:42 INFO     Hit10: 0.599541
+2026-02-02 22:34:42 INFO     MR   : 17.898162
+2026-02-02 22:34:42 INFO     MRR  : 0.240686
+2026-02-02 22:34:42 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:34:45 INFO     Data : 3264
+2026-02-02 22:34:45 INFO     Hit1 : 0.350797
+2026-02-02 22:34:45 INFO     Hit3 : 0.580576
+2026-02-02 22:34:45 INFO     Hit10: 0.729779
+2026-02-02 22:34:45 INFO     MR   : 14.041513
+2026-02-02 22:34:45 INFO     MRR  : 0.490507
+2026-02-02 22:34:45 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:34:47 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:34:47 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:35:02 INFO     100 100 1.313932
+2026-02-02 22:35:02 INFO     -------------------------
+2026-02-02 22:35:02 INFO     | EM Iteration: 7/10
+2026-02-02 22:35:02 INFO     -------------------------
+2026-02-02 22:35:02 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:35:03 INFO     Predictor: read 2383 rules from list.
+2026-02-02 22:35:03 INFO     Preprocess training set
+2026-02-02 22:35:03 INFO     >>>>> Predictor: Training
+2026-02-02 22:35:05 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:35:07 INFO     Data : 1306
+2026-02-02 22:35:07 INFO     Hit1 : 0.092649
+2026-02-02 22:35:07 INFO     Hit3 : 0.243492
+2026-02-02 22:35:07 INFO     Hit10: 0.583461
+2026-02-02 22:35:07 INFO     MR   : 17.227412
+2026-02-02 22:35:07 INFO     MRR  : 0.236370
+2026-02-02 22:35:07 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:35:09 INFO     Data : 3264
+2026-02-02 22:35:09 INFO     Hit1 : 0.356311
+2026-02-02 22:35:09 INFO     Hit3 : 0.589461
+2026-02-02 22:35:09 INFO     Hit10: 0.734988
+2026-02-02 22:35:09 INFO     MR   : 13.418658
+2026-02-02 22:35:09 INFO     MRR  : 0.498965
+2026-02-02 22:35:09 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:35:11 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:35:11 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:35:27 INFO     100 100 1.244295
+2026-02-02 22:35:27 INFO     -------------------------
+2026-02-02 22:35:27 INFO     | EM Iteration: 8/10
+2026-02-02 22:35:27 INFO     -------------------------
+2026-02-02 22:35:27 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:35:28 INFO     Predictor: read 2380 rules from list.
+2026-02-02 22:35:28 INFO     Preprocess training set
+2026-02-02 22:35:28 INFO     >>>>> Predictor: Training
+2026-02-02 22:35:30 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:35:31 INFO     Data : 1306
+2026-02-02 22:35:31 INFO     Hit1 : 0.096478
+2026-02-02 22:35:31 INFO     Hit3 : 0.264931
+2026-02-02 22:35:31 INFO     Hit10: 0.591118
+2026-02-02 22:35:31 INFO     MR   : 18.224349
+2026-02-02 22:35:31 INFO     MRR  : 0.243245
+2026-02-02 22:35:31 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:35:34 INFO     Data : 3264
+2026-02-02 22:35:34 INFO     Hit1 : 0.364890
+2026-02-02 22:35:34 INFO     Hit3 : 0.590380
+2026-02-02 22:35:34 INFO     Hit10: 0.722120
+2026-02-02 22:35:34 INFO     MR   : 14.974724
+2026-02-02 22:35:34 INFO     MRR  : 0.500162
+2026-02-02 22:35:34 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:35:36 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:35:36 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:35:51 INFO     100 100 1.204085
+2026-02-02 22:35:51 INFO     -------------------------
+2026-02-02 22:35:51 INFO     | EM Iteration: 9/10
+2026-02-02 22:35:51 INFO     -------------------------
+2026-02-02 22:35:51 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:35:53 INFO     Predictor: read 2200 rules from list.
+2026-02-02 22:35:53 INFO     Preprocess training set
+2026-02-02 22:35:53 INFO     >>>>> Predictor: Training
+2026-02-02 22:35:55 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:35:56 INFO     Data : 1306
+2026-02-02 22:35:56 INFO     Hit1 : 0.094946
+2026-02-02 22:35:56 INFO     Hit3 : 0.258040
+2026-02-02 22:35:56 INFO     Hit10: 0.578101
+2026-02-02 22:35:56 INFO     MR   : 19.188361
+2026-02-02 22:35:56 INFO     MRR  : 0.237105
+2026-02-02 22:35:56 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:35:59 INFO     Data : 3264
+2026-02-02 22:35:59 INFO     Hit1 : 0.367034
+2026-02-02 22:35:59 INFO     Hit3 : 0.568321
+2026-02-02 22:35:59 INFO     Hit10: 0.715993
+2026-02-02 22:35:59 INFO     MR   : 15.855545
+2026-02-02 22:35:59 INFO     MRR  : 0.494369
+2026-02-02 22:35:59 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:36:01 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:36:01 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:36:15 INFO     100 100 1.417473
+2026-02-02 22:36:15 INFO     -------------------------
+2026-02-02 22:36:15 INFO     | EM Iteration: 10/10
+2026-02-02 22:36:15 INFO     -------------------------
+2026-02-02 22:36:15 INFO     >>>>> Generator: Rule generation with sampling (Mamba)
+2026-02-02 22:36:17 INFO     Predictor: read 2181 rules from list.
+2026-02-02 22:36:17 INFO     Preprocess training set
+2026-02-02 22:36:17 INFO     >>>>> Predictor: Training
+2026-02-02 22:36:19 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:36:20 INFO     Data : 1306
+2026-02-02 22:36:20 INFO     Hit1 : 0.102603
+2026-02-02 22:36:20 INFO     Hit3 : 0.276417
+2026-02-02 22:36:20 INFO     Hit10: 0.583461
+2026-02-02 22:36:20 INFO     MR   : 18.851072
+2026-02-02 22:36:20 INFO     MRR  : 0.244940
+2026-02-02 22:36:20 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:36:23 INFO     Data : 3264
+2026-02-02 22:36:23 INFO     Hit1 : 0.352022
+2026-02-02 22:36:23 INFO     Hit3 : 0.583027
+2026-02-02 22:36:23 INFO     Hit10: 0.722426
+2026-02-02 22:36:23 INFO     MR   : 15.150276
+2026-02-02 22:36:23 INFO     MRR  : 0.491431
+2026-02-02 22:36:23 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-02 22:36:25 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:36:25 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:36:39 INFO     100 100 1.462266
+2026-02-02 22:36:39 INFO     -------------------------
+2026-02-02 22:36:39 INFO     | Post-train Generator
+2026-02-02 22:36:39 INFO     -------------------------
+2026-02-02 22:36:39 INFO     >>>>> Generator: Training (Mamba)
+2026-02-02 22:36:39 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-02 22:39:24 INFO     1000 1000 -24.844927
+2026-02-02 22:39:24 INFO     -------------------------
+2026-02-02 22:39:24 INFO     | Beam Search Best Rules
+2026-02-02 22:39:24 INFO     -------------------------
+2026-02-02 22:39:24 INFO     >>>>> Generator: Beam search with attention saving (Mamba)
+2026-02-02 22:39:26 INFO     Saved 2162 rules with attention to umls/attention_rules_len1.pt
+2026-02-02 22:39:26 INFO     >>>>> Generator: Beam search with attention saving (Mamba)
+2026-02-02 22:39:32 INFO     Saved 4600 rules with attention to umls/attention_rules_len2.pt
+2026-02-02 22:39:32 INFO     >>>>> Generator: Beam search with attention saving (Mamba)
+2026-02-02 22:40:21 INFO     Saved 23000 rules with attention to umls/attention_rules_len3.pt
+2026-02-02 22:40:21 INFO     >>>>> Generator: Beam search with attention saving (Mamba)
+2026-02-02 22:40:51 INFO     Saved 9200 rules with attention to umls/attention_rules_len4.pt
+2026-02-02 22:40:51 INFO     >>>>> Generator: Beam search with attention saving (Mamba)
+2026-02-02 22:41:12 INFO     Saved 4600 rules with attention to umls/attention_rules_len5.pt
+2026-02-02 22:41:12 INFO     -------------------------
+2026-02-02 22:41:12 INFO     | Train Final Predictor+
+2026-02-02 22:41:12 INFO     -------------------------
+2026-02-02 22:41:12 INFO     Predictor+: read 43562 rules from list.
+2026-02-02 22:41:12 INFO     Preprocess training set
+2026-02-02 22:41:12 INFO     -------------------------
+2026-02-02 22:41:12 INFO     | Iteration: 1/5
+2026-02-02 22:41:12 INFO     -------------------------
+2026-02-02 22:41:12 INFO     >>>>> Predictor: Training
+2026-02-02 22:41:34 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:41:49 INFO     Data : 1306
+2026-02-02 22:41:49 INFO     Hit1 : 0.124043
+2026-02-02 22:41:49 INFO     Hit3 : 0.296325
+2026-02-02 22:41:49 INFO     Hit10: 0.691424
+2026-02-02 22:41:49 INFO     MR   : 13.977795
+2026-02-02 22:41:49 INFO     MRR  : 0.279501
+2026-02-02 22:41:49 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:42:18 INFO     Data : 3264
+2026-02-02 22:42:18 INFO     Hit1 : 0.505208
+2026-02-02 22:42:18 INFO     Hit3 : 0.682598
+2026-02-02 22:42:18 INFO     Hit10: 0.808517
+2026-02-02 22:42:18 INFO     MR   : 10.712929
+2026-02-02 22:42:18 INFO     MRR  : 0.616614
+2026-02-02 22:42:18 INFO     Save checkpoint to umls/predictor.pt
+2026-02-02 22:42:18 INFO     -------------------------
+2026-02-02 22:42:18 INFO     | Iteration: 2/5
+2026-02-02 22:42:18 INFO     -------------------------
+2026-02-02 22:42:18 INFO     >>>>> Predictor: Training
+2026-02-02 22:42:40 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:42:55 INFO     Data : 1306
+2026-02-02 22:42:55 INFO     Hit1 : 0.162328
+2026-02-02 22:42:55 INFO     Hit3 : 0.361409
+2026-02-02 22:42:55 INFO     Hit10: 0.740429
+2026-02-02 22:42:55 INFO     MR   : 12.702910
+2026-02-02 22:42:55 INFO     MRR  : 0.326221
+2026-02-02 22:42:55 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:43:24 INFO     Data : 3264
+2026-02-02 22:43:24 INFO     Hit1 : 0.591912
+2026-02-02 22:43:24 INFO     Hit3 : 0.739583
+2026-02-02 22:43:24 INFO     Hit10: 0.835478
+2026-02-02 22:43:24 INFO     MR   : 10.333640
+2026-02-02 22:43:24 INFO     MRR  : 0.680887
+2026-02-02 22:43:24 INFO     Save checkpoint to umls/predictor.pt
+2026-02-02 22:43:24 INFO     -------------------------
+2026-02-02 22:43:24 INFO     | Iteration: 3/5
+2026-02-02 22:43:24 INFO     -------------------------
+2026-02-02 22:43:24 INFO     >>>>> Predictor: Training
+2026-02-02 22:43:46 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:44:01 INFO     Data : 1306
+2026-02-02 22:44:01 INFO     Hit1 : 0.160796
+2026-02-02 22:44:01 INFO     Hit3 : 0.361409
+2026-02-02 22:44:01 INFO     Hit10: 0.763400
+2026-02-02 22:44:01 INFO     MR   : 11.535988
+2026-02-02 22:44:01 INFO     MRR  : 0.327169
+2026-02-02 22:44:01 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:44:29 INFO     Data : 3264
+2026-02-02 22:44:29 INFO     Hit1 : 0.634498
+2026-02-02 22:44:29 INFO     Hit3 : 0.769301
+2026-02-02 22:44:29 INFO     Hit10: 0.854473
+2026-02-02 22:44:29 INFO     MR   : 9.192096
+2026-02-02 22:44:29 INFO     MRR  : 0.715496
+2026-02-02 22:44:29 INFO     Save checkpoint to umls/predictor.pt
+2026-02-02 22:44:29 INFO     -------------------------
+2026-02-02 22:44:29 INFO     | Iteration: 4/5
+2026-02-02 22:44:29 INFO     -------------------------
+2026-02-02 22:44:29 INFO     >>>>> Predictor: Training
+2026-02-02 22:44:51 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:45:06 INFO     Data : 1306
+2026-02-02 22:45:06 INFO     Hit1 : 0.166156
+2026-02-02 22:45:06 INFO     Hit3 : 0.394334
+2026-02-02 22:45:06 INFO     Hit10: 0.771057
+2026-02-02 22:45:06 INFO     MR   : 11.350689
+2026-02-02 22:45:06 INFO     MRR  : 0.338386
+2026-02-02 22:45:06 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:45:34 INFO     Data : 3264
+2026-02-02 22:45:34 INFO     Hit1 : 0.644914
+2026-02-02 22:45:34 INFO     Hit3 : 0.770833
+2026-02-02 22:45:34 INFO     Hit10: 0.845282
+2026-02-02 22:45:34 INFO     MR   : 9.643076
+2026-02-02 22:45:34 INFO     MRR  : 0.720777
+2026-02-02 22:45:34 INFO     Save checkpoint to umls/predictor.pt
+2026-02-02 22:45:34 INFO     -------------------------
+2026-02-02 22:45:34 INFO     | Iteration: 5/5
+2026-02-02 22:45:34 INFO     -------------------------
+2026-02-02 22:45:34 INFO     >>>>> Predictor: Training
+2026-02-02 22:45:56 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-02 22:46:11 INFO     Data : 1306
+2026-02-02 22:46:11 INFO     Hit1 : 0.159265
+2026-02-02 22:46:11 INFO     Hit3 : 0.369832
+2026-02-02 22:46:11 INFO     Hit10: 0.762634
+2026-02-02 22:46:11 INFO     MR   : 12.054364
+2026-02-02 22:46:11 INFO     MRR  : 0.326470
+2026-02-02 22:46:11 INFO     >>>>> Predictor: Evaluating on test
+2026-02-02 22:46:39 INFO     Data : 3264
+2026-02-02 22:46:39 INFO     Hit1 : 0.625000
+2026-02-02 22:46:39 INFO     Hit3 : 0.753676
+2026-02-02 22:46:39 INFO     Hit10: 0.833027
+2026-02-02 22:46:39 INFO     MR   : 10.534926
+2026-02-02 22:46:39 INFO     MRR  : 0.701808
+2026-02-02 22:46:39 INFO     -------------------------
+2026-02-02 22:46:39 INFO     | Final Test Metrics
+2026-02-02 22:46:39 INFO     | MRR:  0.720777
+2026-02-02 22:46:39 INFO     | MR:   9.643076
+2026-02-02 22:46:39 INFO     | H@1:  0.644914
+2026-02-02 22:46:39 INFO     | H@3:  0.770833
+2026-02-02 22:46:39 INFO     | H@10: 0.845282
+2026-02-02 22:46:39 INFO     -------------------------

@@ -1,0 +1,342 @@
+2026-02-04 02:35:27 INFO     ==================================================
+2026-02-04 02:35:27 INFO     ATTENTION MODE ENABLED
+2026-02-04 02:35:27 INFO     Gradient clipping: max_norm=1.0
+2026-02-04 02:35:27 INFO     ==================================================
+2026-02-04 02:35:27 INFO     Scaling by relations: 2 relations
+2026-02-04 02:35:27 INFO       num_candidates: 320 (160 per relation)
+2026-02-04 02:35:27 INFO       num_selected: 120 (60 per relation)
+2026-02-04 02:35:27 INFO     ============================================================
+2026-02-04 02:35:27 INFO     | RL-GUIDED RULE GENERATION
+2026-02-04 02:35:27 INFO     ============================================================
+2026-02-04 02:35:27 INFO     | Step 1: Pre-train Generator (GRU)
+2026-02-04 02:35:27 INFO     ============================================================
+2026-02-04 02:35:28 INFO     >>>>> Generator: Training
+2026-02-04 02:35:28 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-04 02:35:31 INFO     1000 10000 0.270303
+2026-02-04 02:35:33 INFO     2000 10000 0.263680
+2026-02-04 02:35:35 INFO     3000 10000 0.263637
+2026-02-04 02:35:38 INFO     4000 10000 0.263622
+2026-02-04 02:35:40 INFO     5000 10000 0.263594
+2026-02-04 02:35:43 INFO     6000 10000 0.263586
+2026-02-04 02:35:45 INFO     7000 10000 0.263567
+2026-02-04 02:35:48 INFO     8000 10000 0.268153
+2026-02-04 02:35:50 INFO     9000 10000 0.263942
+2026-02-04 02:35:53 INFO     10000 10000 0.263676
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     | Step 2: Initializing RL-Guided Generator
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     Running in: RL mode (value filtering enabled)
+2026-02-04 02:35:53 INFO     Value network target: H-SCORE
+2026-02-04 02:35:53 INFO     Sampling initial rules for warm-start...
+2026-02-04 02:35:53 INFO     >>>>> Generator: Rule generation with sampling
+2026-02-04 02:35:53 INFO     Warm-starting value network with 7 rules...
+2026-02-04 02:35:53 INFO     Initializing value network with warm-start...
+2026-02-04 02:35:53 INFO     Predictor: read 7 rules from list.
+2026-02-04 02:35:53 INFO     Preprocess training set
+2026-02-04 02:35:53 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:53 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-04 02:35:53 INFO     Value network will predict H-SCORES only
+2026-02-04 02:35:53 INFO     Training value network on 7 rules...
+2026-02-04 02:35:53 INFO     Value Network Epoch 10/30, Loss: 0.119082
+2026-02-04 02:35:53 INFO     Value Network Epoch 20/30, Loss: 0.021189
+2026-02-04 02:35:53 INFO     Value Network Epoch 30/30, Loss: 0.040974
+2026-02-04 02:35:53 INFO     Value network initialization complete.
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     | Step 3: RL-Guided Training
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     | RL-Guided Iteration 1/5
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     Sampling ~320 candidate rules...
+2026-02-04 02:35:53 INFO     >>>>> Generator: Rule generation with sampling
+2026-02-04 02:35:53 INFO     Generated 7 candidate rules
+2026-02-04 02:35:53 INFO     Using 7 rules (first iteration - value network not ready)
+2026-02-04 02:35:53 INFO     Training predictor with selected rules...
+2026-02-04 02:35:53 INFO     Predictor: read 7 rules from list.
+2026-02-04 02:35:53 INFO     Preprocess training set
+2026-02-04 02:35:53 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:53 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:53 INFO     Data : 24
+2026-02-04 02:35:53 INFO     Hit1 : 0.916667
+2026-02-04 02:35:53 INFO     Hit3 : 0.958333
+2026-02-04 02:35:53 INFO     Hit10: 0.958333
+2026-02-04 02:35:53 INFO     MR   : 1.708333
+2026-02-04 02:35:53 INFO     MRR  : 0.939951
+2026-02-04 02:35:53 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:53 INFO     Data : 24
+2026-02-04 02:35:53 INFO     Hit1 : 1.000000
+2026-02-04 02:35:53 INFO     Hit3 : 1.000000
+2026-02-04 02:35:53 INFO     Hit10: 1.000000
+2026-02-04 02:35:53 INFO     MR   : 1.000000
+2026-02-04 02:35:53 INFO     MRR  : 1.000000
+2026-02-04 02:35:53 INFO     Computing H-scores...
+2026-02-04 02:35:53 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-04 02:35:53 INFO     Updating value network...
+2026-02-04 02:35:53 INFO     Updating generator on top rules...
+2026-02-04 02:35:53 INFO     Training generator on 7/7 rules (fraction=1.0)
+2026-02-04 02:35:53 INFO     >>>>> Generator: Training
+2026-02-04 02:35:53 INFO     100 100 0.421783
+2026-02-04 02:35:53 INFO     Iteration 1 complete. Best Test MRR: 1.000000
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     | RL-Guided Iteration 2/5
+2026-02-04 02:35:53 INFO     ============================================================
+2026-02-04 02:35:53 INFO     Sampling ~320 candidate rules...
+2026-02-04 02:35:53 INFO     >>>>> Generator: Rule generation with sampling
+2026-02-04 02:35:54 INFO     Generated 7 candidate rules
+2026-02-04 02:35:54 INFO     Selecting top 120 rules by value prediction...
+2026-02-04 02:35:54 INFO     Selected 7 rules (value-filtered)
+2026-02-04 02:35:54 INFO     Training predictor with selected rules...
+2026-02-04 02:35:54 INFO     Predictor: read 7 rules from list.
+2026-02-04 02:35:54 INFO     Preprocess training set
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:54 INFO     Data : 24
+2026-02-04 02:35:54 INFO     Hit1 : 0.833333
+2026-02-04 02:35:54 INFO     Hit3 : 1.000000
+2026-02-04 02:35:54 INFO     Hit10: 1.000000
+2026-02-04 02:35:54 INFO     MR   : 1.208333
+2026-02-04 02:35:54 INFO     MRR  : 0.909722
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:54 INFO     Data : 24
+2026-02-04 02:35:54 INFO     Hit1 : 0.958333
+2026-02-04 02:35:54 INFO     Hit3 : 1.000000
+2026-02-04 02:35:54 INFO     Hit10: 1.000000
+2026-02-04 02:35:54 INFO     MR   : 1.041667
+2026-02-04 02:35:54 INFO     MRR  : 0.979167
+2026-02-04 02:35:54 INFO     Computing H-scores...
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-04 02:35:54 INFO     Updating value network...
+2026-02-04 02:35:54 INFO     Updating generator on top rules...
+2026-02-04 02:35:54 INFO     Training generator on 7/7 rules (fraction=1.0)
+2026-02-04 02:35:54 INFO     >>>>> Generator: Training
+2026-02-04 02:35:54 INFO     100 100 0.390379
+2026-02-04 02:35:54 INFO     Iteration 2 complete. Best Test MRR: 1.000000
+2026-02-04 02:35:54 INFO     ============================================================
+2026-02-04 02:35:54 INFO     | RL-Guided Iteration 3/5
+2026-02-04 02:35:54 INFO     ============================================================
+2026-02-04 02:35:54 INFO     Sampling ~320 candidate rules...
+2026-02-04 02:35:54 INFO     >>>>> Generator: Rule generation with sampling
+2026-02-04 02:35:54 INFO     Generated 7 candidate rules
+2026-02-04 02:35:54 INFO     Selecting top 120 rules by value prediction...
+2026-02-04 02:35:54 INFO     Selected 7 rules (value-filtered)
+2026-02-04 02:35:54 INFO     Training predictor with selected rules...
+2026-02-04 02:35:54 INFO     Predictor: read 7 rules from list.
+2026-02-04 02:35:54 INFO     Preprocess training set
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:54 INFO     Data : 24
+2026-02-04 02:35:54 INFO     Hit1 : 0.916667
+2026-02-04 02:35:54 INFO     Hit3 : 0.958333
+2026-02-04 02:35:54 INFO     Hit10: 0.958333
+2026-02-04 02:35:54 INFO     MR   : 2.750000
+2026-02-04 02:35:54 INFO     MRR  : 0.938492
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:54 INFO     Data : 24
+2026-02-04 02:35:54 INFO     Hit1 : 1.000000
+2026-02-04 02:35:54 INFO     Hit3 : 1.000000
+2026-02-04 02:35:54 INFO     Hit10: 1.000000
+2026-02-04 02:35:54 INFO     MR   : 1.000000
+2026-02-04 02:35:54 INFO     MRR  : 1.000000
+2026-02-04 02:35:54 INFO     Computing H-scores...
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-04 02:35:54 INFO     Updating value network...
+2026-02-04 02:35:54 INFO     Updating generator on top rules...
+2026-02-04 02:35:54 INFO     Training generator on 7/7 rules (fraction=1.0)
+2026-02-04 02:35:54 INFO     >>>>> Generator: Training
+2026-02-04 02:35:54 INFO     100 100 0.385211
+2026-02-04 02:35:54 INFO     Iteration 3 complete. Best Test MRR: 1.000000
+2026-02-04 02:35:54 INFO     ============================================================
+2026-02-04 02:35:54 INFO     | RL-Guided Iteration 4/5
+2026-02-04 02:35:54 INFO     ============================================================
+2026-02-04 02:35:54 INFO     Sampling ~320 candidate rules...
+2026-02-04 02:35:54 INFO     >>>>> Generator: Rule generation with sampling
+2026-02-04 02:35:54 INFO     Generated 7 candidate rules
+2026-02-04 02:35:54 INFO     Selecting top 120 rules by value prediction...
+2026-02-04 02:35:54 INFO     Selected 7 rules (value-filtered)
+2026-02-04 02:35:54 INFO     Training predictor with selected rules...
+2026-02-04 02:35:54 INFO     Predictor: read 7 rules from list.
+2026-02-04 02:35:54 INFO     Preprocess training set
+2026-02-04 02:35:54 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:55 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:55 INFO     Data : 24
+2026-02-04 02:35:55 INFO     Hit1 : 1.000000
+2026-02-04 02:35:55 INFO     Hit3 : 1.000000
+2026-02-04 02:35:55 INFO     Hit10: 1.000000
+2026-02-04 02:35:55 INFO     MR   : 1.000000
+2026-02-04 02:35:55 INFO     MRR  : 1.000000
+2026-02-04 02:35:55 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:55 INFO     Data : 24
+2026-02-04 02:35:55 INFO     Hit1 : 1.000000
+2026-02-04 02:35:55 INFO     Hit3 : 1.000000
+2026-02-04 02:35:55 INFO     Hit10: 1.000000
+2026-02-04 02:35:55 INFO     MR   : 1.000000
+2026-02-04 02:35:55 INFO     MRR  : 1.000000
+2026-02-04 02:35:55 INFO     Computing H-scores...
+2026-02-04 02:35:55 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-04 02:35:55 INFO     Updating value network...
+2026-02-04 02:35:55 INFO     Updating generator on top rules...
+2026-02-04 02:35:55 INFO     Training generator on 7/7 rules (fraction=1.0)
+2026-02-04 02:35:55 INFO     >>>>> Generator: Training
+2026-02-04 02:35:55 INFO     100 100 0.380152
+2026-02-04 02:35:55 INFO     Iteration 4 complete. Best Test MRR: 1.000000
+2026-02-04 02:35:55 INFO     ============================================================
+2026-02-04 02:35:55 INFO     | RL-Guided Iteration 5/5
+2026-02-04 02:35:55 INFO     ============================================================
+2026-02-04 02:35:55 INFO     Sampling ~320 candidate rules...
+2026-02-04 02:35:55 INFO     >>>>> Generator: Rule generation with sampling
+2026-02-04 02:35:55 INFO     Generated 7 candidate rules
+2026-02-04 02:35:55 INFO     Selecting top 120 rules by value prediction...
+2026-02-04 02:35:55 INFO     Selected 7 rules (value-filtered)
+2026-02-04 02:35:55 INFO     Training predictor with selected rules...
+2026-02-04 02:35:55 INFO     Predictor: read 7 rules from list.
+2026-02-04 02:35:55 INFO     Preprocess training set
+2026-02-04 02:35:55 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:55 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:55 INFO     Data : 24
+2026-02-04 02:35:55 INFO     Hit1 : 0.958333
+2026-02-04 02:35:55 INFO     Hit3 : 0.958333
+2026-02-04 02:35:55 INFO     Hit10: 1.000000
+2026-02-04 02:35:55 INFO     MR   : 1.125000
+2026-02-04 02:35:55 INFO     MRR  : 0.968750
+2026-02-04 02:35:55 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:55 INFO     Data : 24
+2026-02-04 02:35:55 INFO     Hit1 : 1.000000
+2026-02-04 02:35:55 INFO     Hit3 : 1.000000
+2026-02-04 02:35:55 INFO     Hit10: 1.000000
+2026-02-04 02:35:55 INFO     MR   : 1.000000
+2026-02-04 02:35:55 INFO     MRR  : 1.000000
+2026-02-04 02:35:55 INFO     Computing H-scores...
+2026-02-04 02:35:55 INFO     >>>>> Predictor: Computing H scores of rules
+2026-02-04 02:35:55 INFO     Updating value network...
+2026-02-04 02:35:55 INFO     Updating generator on top rules...
+2026-02-04 02:35:55 INFO     Training generator on 7/7 rules (fraction=1.0)
+2026-02-04 02:35:55 INFO     >>>>> Generator: Training
+2026-02-04 02:35:55 INFO     100 100 0.376633
+2026-02-04 02:35:55 INFO     Iteration 5 complete. Best Test MRR: 1.000000
+2026-02-04 02:35:55 INFO     ============================================================
+2026-02-04 02:35:55 INFO     | Step 4: Post-train Generator
+2026-02-04 02:35:55 INFO     ============================================================
+2026-02-04 02:35:55 INFO     >>>>> Generator: Training
+2026-02-04 02:35:55 INFO     >>>>> Gradient clipping enabled: max_norm=1.0
+2026-02-04 02:35:58 INFO     1000 1000 0.375877
+2026-02-04 02:35:58 INFO     ============================================================
+2026-02-04 02:35:58 INFO     | Step 5: Beam Search Best Rules
+2026-02-04 02:35:58 INFO     ============================================================
+2026-02-04 02:35:58 INFO     >>>>> Generator: Beam search with attention saving (GRU)
+2026-02-04 02:35:59 INFO     Saved 30 rules with attention to Countries_S3/attention_rules_len3.pt
+2026-02-04 02:35:59 INFO     Generated 30 final rules via beam search
+2026-02-04 02:35:59 INFO     ============================================================
+2026-02-04 02:35:59 INFO     | Step 6: Train Final Predictor+
+2026-02-04 02:35:59 INFO     ============================================================
+2026-02-04 02:35:59 INFO     Predictor+: read 30 rules from list.
+2026-02-04 02:35:59 INFO     Preprocess training set
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     | Final Iteration: 1/5
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:59 INFO     Data : 24
+2026-02-04 02:35:59 INFO     Hit1 : 0.208333
+2026-02-04 02:35:59 INFO     Hit3 : 0.875000
+2026-02-04 02:35:59 INFO     Hit10: 0.958333
+2026-02-04 02:35:59 INFO     MR   : 2.958333
+2026-02-04 02:35:59 INFO     MRR  : 0.516082
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:59 INFO     Data : 24
+2026-02-04 02:35:59 INFO     Hit1 : 0.125000
+2026-02-04 02:35:59 INFO     Hit3 : 0.833333
+2026-02-04 02:35:59 INFO     Hit10: 1.000000
+2026-02-04 02:35:59 INFO     MR   : 2.541667
+2026-02-04 02:35:59 INFO     MRR  : 0.487847
+2026-02-04 02:35:59 INFO     Save checkpoint to Countries_S3/predictor.pt
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     | Final Iteration: 2/5
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:59 INFO     Data : 24
+2026-02-04 02:35:59 INFO     Hit1 : 0.000000
+2026-02-04 02:35:59 INFO     Hit3 : 0.791667
+2026-02-04 02:35:59 INFO     Hit10: 0.958333
+2026-02-04 02:35:59 INFO     MR   : 3.666667
+2026-02-04 02:35:59 INFO     MRR  : 0.362923
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:59 INFO     Data : 24
+2026-02-04 02:35:59 INFO     Hit1 : 0.000000
+2026-02-04 02:35:59 INFO     Hit3 : 0.833333
+2026-02-04 02:35:59 INFO     Hit10: 1.000000
+2026-02-04 02:35:59 INFO     MR   : 2.875000
+2026-02-04 02:35:59 INFO     MRR  : 0.395486
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     | Final Iteration: 3/5
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Training
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:35:59 INFO     Data : 24
+2026-02-04 02:35:59 INFO     Hit1 : 0.041667
+2026-02-04 02:35:59 INFO     Hit3 : 0.791667
+2026-02-04 02:35:59 INFO     Hit10: 0.958333
+2026-02-04 02:35:59 INFO     MR   : 3.291667
+2026-02-04 02:35:59 INFO     MRR  : 0.391493
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:35:59 INFO     Data : 24
+2026-02-04 02:35:59 INFO     Hit1 : 0.041667
+2026-02-04 02:35:59 INFO     Hit3 : 0.791667
+2026-02-04 02:35:59 INFO     Hit10: 1.000000
+2026-02-04 02:35:59 INFO     MR   : 2.833333
+2026-02-04 02:35:59 INFO     MRR  : 0.413591
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     | Final Iteration: 4/5
+2026-02-04 02:35:59 INFO     -------------------------
+2026-02-04 02:35:59 INFO     >>>>> Predictor: Training
+2026-02-04 02:36:00 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:36:00 INFO     Data : 24
+2026-02-04 02:36:00 INFO     Hit1 : 0.000000
+2026-02-04 02:36:00 INFO     Hit3 : 0.791667
+2026-02-04 02:36:00 INFO     Hit10: 0.958333
+2026-02-04 02:36:00 INFO     MR   : 3.291667
+2026-02-04 02:36:00 INFO     MRR  : 0.364087
+2026-02-04 02:36:00 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:36:00 INFO     Data : 24
+2026-02-04 02:36:00 INFO     Hit1 : 0.000000
+2026-02-04 02:36:00 INFO     Hit3 : 0.791667
+2026-02-04 02:36:00 INFO     Hit10: 1.000000
+2026-02-04 02:36:00 INFO     MR   : 2.875000
+2026-02-04 02:36:00 INFO     MRR  : 0.392758
+2026-02-04 02:36:00 INFO     -------------------------
+2026-02-04 02:36:00 INFO     | Final Iteration: 5/5
+2026-02-04 02:36:00 INFO     -------------------------
+2026-02-04 02:36:00 INFO     >>>>> Predictor: Training
+2026-02-04 02:36:00 INFO     >>>>> Predictor: Evaluating on valid
+2026-02-04 02:36:00 INFO     Data : 24
+2026-02-04 02:36:00 INFO     Hit1 : 0.041667
+2026-02-04 02:36:00 INFO     Hit3 : 0.791667
+2026-02-04 02:36:00 INFO     Hit10: 0.958333
+2026-02-04 02:36:00 INFO     MR   : 3.333333
+2026-02-04 02:36:00 INFO     MRR  : 0.384549
+2026-02-04 02:36:00 INFO     >>>>> Predictor: Evaluating on test
+2026-02-04 02:36:00 INFO     Data : 24
+2026-02-04 02:36:00 INFO     Hit1 : 0.041667
+2026-02-04 02:36:00 INFO     Hit3 : 0.750000
+2026-02-04 02:36:00 INFO     Hit10: 1.000000
+2026-02-04 02:36:00 INFO     MR   : 2.833333
+2026-02-04 02:36:00 INFO     MRR  : 0.412202
+2026-02-04 02:36:00 INFO     ============================================================
+2026-02-04 02:36:00 INFO     | FINAL TEST METRICS
+2026-02-04 02:36:00 INFO     | MRR:  0.487847
+2026-02-04 02:36:00 INFO     | MR:   2.541667
+2026-02-04 02:36:00 INFO     | H@1:  0.125000
+2026-02-04 02:36:00 INFO     | H@3:  0.833333
+2026-02-04 02:36:00 INFO     | H@10: 1.000000
+2026-02-04 02:36:00 INFO     ============================================================
+2026-02-04 02:36:00 INFO     
+2026-02-04 02:36:00 INFO     Summary:
+2026-02-04 02:36:00 INFO       - RL iterations: 5 (vs standard 5 EM)
+2026-02-04 02:36:00 INFO       - Candidates per iteration: 320
+2026-02-04 02:36:00 INFO       - Selected rules per iteration: 120
+2026-02-04 02:36:00 INFO       - Scaling: 160 candidates/rel, 60 selected/rel
+2026-02-04 02:36:00 INFO       - Value filtering: ENABLED (RL mode)
+2026-02-04 02:36:00 INFO       - Value network predicts: H-SCORE
+2026-02-04 02:36:00 INFO       - Generator training: 100% of rules (1.0=all like EM)
+2026-02-04 02:36:00 INFO       - Total rules evaluated: 35
+2026-02-04 02:36:00 INFO       - Final MRR: 0.487847
